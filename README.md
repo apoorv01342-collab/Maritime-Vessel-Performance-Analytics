@@ -151,36 +151,40 @@ These are scenario-based estimates calculated using an assumed bunker price of $
 They should not be interpreted as verified realized savings or a complete voyage-cost optimization.
 
 5. Key DAX Calculations
-Total Fuel Consumption
+   
+Total Fuel Consumption:
+
 Total Fuel (MT) =
 SUM(Fact_NoonReports[ME_FO_MT])
 +
 SUM(Fact_NoonReports[AE_MGO_MT])
-Main-Engine Fuel Rate
+
+Main-Engine Fuel Rate:
+
 ME Fuel Consumption (MT/Day) =
 DIVIDE(
     SUM(Fact_NoonReports[ME_FO_MT]) * 24,
     SUM(Fact_NoonReports[Steaming_Hours])
 )
-Expected Main-Engine Fuel Consumption
+
+Expected Main-Engine Fuel Consumption:
 Expected ME Fuel (MT) =
 SUMX(
     Fact_NoonReports,
     RELATED(Dim_Vessel[Baseline_FO_Per_Day])
         * (Fact_NoonReports[Steaming_Hours] / 24)
 )
-Fuel Variance
-Fuel Variance (MT) =
-SUM(Fact_NoonReports[ME_FO_MT])
--
-[Expected ME Fuel (MT)]
+
+
+Fuel Variance (MT) = 
+SUM(Fact_NoonReports[ME_FO_MT] -[Expected ME Fuel(MT)]
+
+
 Carbon Dioxide Emissions
 CO2 Emissions (MT) =
 SUM(Fact_NoonReports[ME_FO_MT]) * 3.114
 +
 SUM(Fact_NoonReports[AE_MGO_MT]) * 3.206
-
-The calculation assumes the specified fuel categories and emission conversion factors apply to the dataset.
 
 Carbon Intensity Indicator
 Attained CII =
@@ -193,38 +197,41 @@ This produces a DWT-based carbon-intensity indicator expressed in g CO₂/(DWT �
 
 The dashboard uses illustrative rating thresholds rather than claiming official IMO compliance ratings.
 
+
 6. Technical Skills Demonstrated
 
 Power BI
 
-Interactive dashboard development
-Data modelling and relationships
-Slicer configuration
-Cross-filtering
-KPI visualizations
-Time-series analysis
-Scenario simulation
+1 Interactive dashboard development
+2 Data modelling and relationships
+3 Slicer configuration
+4 Cross-filtering
+5 KPI visualizations
+6 Time-series analysis
+7 Scenario simulation
 
 DAX
 
-CALCULATE
-SUMX
-RELATED
-DIVIDE
-SWITCH
-SELECTEDVALUE
-POWER
-Filter-context calculations
+1 CALCULATE
+2 SUMX
+3 RELATED
+4 DIVIDE
+5 SWITCH
+6 SELECTEDVALUE
+7 POWER
+8 Filter-context calculations
 
 Maritime Domain Knowledge
 
-Main-engine and auxiliary-engine fuel consumption
-Vessel speed-performance relationships
-Fuel-consumption normalization
-Propeller slip analysis
-Weather-related performance monitoring
-Carbon-intensity calculations
-Slow-steaming scenario modelling
+1 Main-engine and auxiliary-engine fuel consumption
+2 Vessel speed-performance relationships
+3 Fuel-consumption normalization
+4 Propeller slip analysis
+5 Weather-related performance monitoring
+6 Carbon-intensity calculations
+7 Slow-steaming scenario modelling
+
+
 7. Key Analytical Findings
 
 The project demonstrates that:
@@ -246,6 +253,8 @@ Fuel-rate comparisons do not fully normalize weather and loading effects.
 Propeller slip trends are not conclusive evidence of hull fouling.
 CII rating bands are illustrative and are not official IMO ratings.
 Simulation outputs exclude several operational and commercial factors, including the financial effects of longer voyage durations.
+
+
 9. Project Structure
 
 Recommended GitHub repository structure:
@@ -264,6 +273,8 @@ Maritime-Vessel-Performance-Analytics/
 │
 └── Documentation/
     └── Methodology_and_Assumptions.md
+
+    
 10. Future Enhancements
 
 Potential improvements include:
