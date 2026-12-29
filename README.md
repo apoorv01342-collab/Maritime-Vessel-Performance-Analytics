@@ -299,3 +299,19 @@ Power BI Analyst
 Maritime Sustainability Analyst
 
 It combines practical marine engineering knowledge with data analytics to support operational performance monitoring and decision-making.
+
+---
+
+## 📊 Dashboard Screenshots
+
+### 1. Fleet Executive Overview
+
+![Fleet Executive Overview](Analytics%20screenshots%20folder/Fleet_executive_overview.png)
+
+### 2. Hull Fouling & Weather Analysis
+
+![Hull Fouling and Weather Analysis](Analytics%20screenshots%20folder/Hull%20fouling%20%26%20weather%20analysis.png)
+
+### 3. Slow-Steaming Simulator
+
+![Slow-Steaming Simulator](Analytics%20screenshots%20folder/Slow%20steaming%20simulator.png)
