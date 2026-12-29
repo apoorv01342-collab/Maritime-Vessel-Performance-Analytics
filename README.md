@@ -242,6 +242,8 @@ Fuel consumption should be normalized by operating duration when comparing perfo
 Calm-weather propeller slip can provide a potential deterioration signal, subject to further operational validation.
 Reduced operating speeds can produce modelled main-engine fuel savings under the selected assumptions.
 Carbon-intensity indicators require careful interpretation, particularly when applying illustrative fleet benchmarks.
+
+
 8. Limitations and Assumptions
 
 The following limitations apply:
@@ -256,23 +258,19 @@ Simulation outputs exclude several operational and commercial factors, including
 
 
 9. Project Structure
-
-Recommended GitHub repository structure:
-
+```text
 Maritime-Vessel-Performance-Analytics/
 │
 ├── README.md
+├── Maritime_vessel_performance_analytics.pbix
 │
-├── PowerBI/
-│   └── Maritime_Vessel_Performance_Analytics.pbix
-│
-├── Screenshots/
-│   ├── Fleet_Executive_Overview.png
-│   ├── Hull_Fouling_Weather_Analysis.png
-│   └── Slow_Steaming_Simulator.png
-│
-└── Documentation/
-    └── Methodology_and_Assumptions.md
+└── Analytics screenshots folder/
+    ├── Fleet_executive_overview.png
+    ├── Hull fouling & weather analysis.png
+    └── Slow steaming simulator.png
+```
+
+
 
     
 10. Future Enhancements
@@ -291,12 +289,17 @@ Commercial assessment of slow-steaming impacts
 
 This project demonstrates skills relevant to:
 
-Vessel Performance Engineer
-Fleet Performance Analyst
-Maritime Data Analyst
-Marine Operations Analyst
-Power BI Analyst
-Maritime Sustainability Analyst
+- Vessel Performance Engineer
+  
+- Fleet Performance Analyst
+
+- Maritime Data Analyst
+
+- Marine Operations Analyst
+
+- Power BI Analyst
+
+- Maritime Sustainability Analyst
 
 It combines practical marine engineering knowledge with data analytics to support operational performance monitoring and decision-making.
 
